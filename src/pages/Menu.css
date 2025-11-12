@@ -1,0 +1,112 @@
+.menu-page {
+  margin-top: 100px;
+  padding: 2rem 0;
+}
+
+.menu-page h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.category-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border: 2px solid #ff6b6b;
+  background: white;
+  color: #ff6b6b;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: #ff6b6b;
+  color: white;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.menu-item {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+}
+
+.donut-image {
+  height: 200px;
+  background-color: #ddd;
+}
+
+.donut-image.glazed { background: linear-gradient(45deg, #f8de7e, #f5d166); }
+.donut-image.chocolate { background: linear-gradient(45deg, #8B4513, #D2691E); }
+.donut-image.boston-cream { background: linear-gradient(45deg, #f8de7e, #8B4513); }
+.donut-image.jelly { background: linear-gradient(45deg, #ff6b6b, #f8de7e); }
+.donut-image.maple-bacon { background: linear-gradient(45deg, #D2691E, #8B4513); }
+.donut-image.cinnamon { background: linear-gradient(45deg, #D2691E, #f8de7e); }
+.donut-image.red-velvet { background: linear-gradient(45deg, #dc143c, #8B0000); }
+.donut-image.old-fashioned { background: linear-gradient(45deg, #D2691E, #8B4513); }
+
+.item-info {
+  padding: 1.5rem;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.item-header h3 {
+  color: #333;
+  margin: 0;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ff6b6b;
+}
+
+.description {
+  color: #666;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.add-to-cart {
+  width: 100%;
+  padding: 12px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-to-cart:hover {
+  background: #ff5252;
+}
